@@ -1,2 +1,4 @@
-# algorithmization-and-programming-labs-3
-repository for the subject of algorithmization and programming 3
+# lab-4
+## В:1
+Масиви і покажчики
+Мета роботи – ознайомитися з формами визначення одновимірних масивів у мові Сі, використанням покажчиків при роботі з масивами, навчитися формувати числові і символьні масиви.
