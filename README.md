@@ -1,2 +1,2 @@
-# algorithmization-and-programming-labs-3
-repository for the subject of algorithmization and programming 3
+# labs: 4-6
+## В:21
